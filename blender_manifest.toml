@@ -1,0 +1,17 @@
+schema_version = "1.0.0"
+
+id = "dynamic_sun"
+version = "1.0.0"
+name = "Dynamic Sun"
+tagline = "Lumiere solaire realiste calculee depuis l'heure, la date et la localisation"
+maintainer = "Mikael <noreply@example.com>"
+type = "add-on"
+
+blender_version_min = "5.1.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+[permissions]
+# Aucune permission speciale requise (pas de reseau, pas d'acces fichiers externes)
